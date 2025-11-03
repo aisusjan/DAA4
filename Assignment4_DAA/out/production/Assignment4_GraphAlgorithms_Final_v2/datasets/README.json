@@ -1,0 +1,5 @@
+{
+  "description": "Nine auto-generated directed graphs for testing GraphAlgorithms.java. Edge weights are integers 1..10. No self-loops.",
+  "format": "JSON with keys: n, edges (list of {u,v,w}), directed, source, weight_model",
+  "files_count": 9
+}
